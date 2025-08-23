@@ -1,1 +1,3 @@
-![Alt Text] (img/screenshot.jpg?raw=true "Screenshot")
+Referenced screnshot:
+![screenshot](img/screenshot.jpg)
+source: https://www.tooplate.com/view/2110-character
